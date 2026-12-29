@@ -1,9 +1,9 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.webp">
-  <img src="assets/banner-light.webp" alt="Kuze, full-stack and mobile developer. An anime girl with pink hair hugs a white bunny plush under a blue sky." width="100%">
+  <img src="assets/banner-light.webp" alt="Kuze, backend and automation developer. An anime girl with pink hair hugs a white bunny plush under a blue sky." width="100%">
 </picture>
 
-Hi, I'm Kuze, a developer from Bekasi, Indonesia. I build web apps, Android apps, and automation tools at Novarco ID.
+Hi, I'm Kuze, a backend and automation developer from Bekasi, Indonesia. I build backends and automation tools at Novarco ID.
 
 ### Selected projects
 
@@ -16,7 +16,7 @@ Hi, I'm Kuze, a developer from Bekasi, Indonesia. I build web apps, Android apps
 
 ### What I work with
 
-**Web:** PHP, Laravel, Node.js, Vue.js, Next.js  
-**Mobile:** Android (Java)  
-**Languages:** JavaScript, TypeScript, Java, PHP, Lua  
-**Data:** MySQL
+**Backend:** Node.js, PHP, Laravel  
+**Automation:** Node.js, JavaScript  
+**Data:** MySQL  
+**Also used:** Vue.js, Next.js, TypeScript, Java, Android, Lua
