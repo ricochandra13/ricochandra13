@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" alt="Kuze, full-stack and mobile developer from Indonesia" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.webp">
+  <img src="assets/banner-light.webp" alt="Kuze, full-stack and mobile developer. An anime girl with pink hair hugs a white bunny plush under a blue sky." width="100%">
 </picture>
 
 Hi, I'm Kuze, a developer from Bekasi, Indonesia. I build web apps, Android apps, and automation tools at Novarco ID.
