@@ -1,24 +1,22 @@
-<h1 align="center">Hi, I'm Kuze</h1>
-<p align="center">Full-stack &amp; mobile developer from Indonesia — web, Android, and automation.</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" alt="Kuze, full-stack and mobile developer from Indonesia" width="100%">
+</picture>
 
----
+Hi, I'm Kuze, a developer from Bekasi, Indonesia. I build web apps, Android apps, and automation tools at Novarco ID.
 
-### Tech Stack
+### Selected projects
 
-**Web / Backend:** PHP &middot; Laravel &middot; Node.js &middot; Vue.js &middot; Next.js / React  
+| Project | What it does | Built with |
+| --- | --- | --- |
+| [QRIS Converter](https://github.com/ricochandra13/qris-converter-vuejs) | Turns a static QRIS payment code into a dynamic one with a set amount | Vue 3 |
+| [Mini Kasir](https://github.com/ricochandra13/Aplikasi-Mini-Kasir-Sederhana) | Desktop point-of-sale app for a small food shop | Java, MySQL |
+| [News Management](https://github.com/ricochandra13/Management-Berita-Indonesia) | Desktop app for managing articles, authors, genres, and members | Java, MySQL |
+| [Brave Profile List](https://github.com/ricochandra13/brave-profile-list) | Lists the profiles in a Brave browser install, adapted from [chrome-profile-list](https://github.com/israelroldan/chrome-profile-list) | Node.js |
+
+### What I work with
+
+**Web:** PHP, Laravel, Node.js, Vue.js, Next.js  
 **Mobile:** Android (Java)  
-**Scripting:** JavaScript &middot; TypeScript &middot; Lua  
-**Data:** MySQL &middot; SQL
-
-### Focus
-- Web application development (Laravel, Vue, Next.js)
-- Android application development (Java)
-- Automation &amp; internal tooling (Node.js)
-
-### GitHub Stats
-
-![stats](https://github-readme-stats.vercel.app/api?username=ricochandra13&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
-![top langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ricochandra13&layout=compact&theme=tokyonight&hide_border=true)
-
----
-<p align="center"><i>Always building.</i></p>
+**Languages:** JavaScript, TypeScript, Java, PHP, Lua  
+**Data:** MySQL
